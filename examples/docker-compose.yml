@@ -1,0 +1,11 @@
+# Emulator Console next to emulators running on this machine (Linux).
+# Host networking keeps every port on 127.0.0.1; nothing is published to the network.
+#   EMULATOR_CONSOLE_UID=$(id -u) EMULATOR_CONSOLE_GID=$(id -g) docker compose -f examples/docker-compose.yml up
+services:
+  emulator-console:
+    build: ..
+    network_mode: host
+    user: "${EMULATOR_CONSOLE_UID:?set EMULATOR_CONSOLE_UID to your user id}:${EMULATOR_CONSOLE_GID:?set EMULATOR_CONSOLE_GID to your group id}"
+    volumes:
+      - ${HOME}/.aws/emulator:/data/emulator:ro
+      - ${HOME}/.local/share/emulator-console:/data/emulator-console

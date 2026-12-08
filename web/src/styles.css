@@ -1,0 +1,8 @@
+/* Layout helpers only; visual styling comes from Cloudscape's default theme. */
+.es-code pre { max-height: 60vh; overflow: auto; }
+.es-mono { font-family: Monaco, Menlo, Consolas, "Courier Prime", Courier, "Courier New", monospace; font-size: 12px; word-break: break-all; }
+.es-nowrap { white-space: nowrap; }
+.es-truncate { display: inline-block; max-width: 100%; overflow: hidden; text-overflow: ellipsis; white-space: nowrap; vertical-align: bottom; }
+kbd { font-family: inherit; font-size: 12px; padding: 1px 6px; border: 1px solid currentColor; border-radius: 4px; opacity: 0.85; }
+.es-json-editor textarea { font-family: Monaco, Menlo, Consolas, "Courier New", monospace; font-size: 12px; }
+.ace_print-margin { display: none; }

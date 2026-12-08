@@ -1,0 +1,12 @@
+Emulator Console
+Copyright 2026 The Emulator Console authors
+
+This product includes data derived from AWS Emulator (https://github.com/aws/aws-emulator):
+the Smithy API models (services/*/smithy-model), operation stub markers and known-issue
+titles in catalog/, and the fidelity scores published with its releases. That material is
+dedicated to the public domain under CC0 1.0 Universal; attribution is given as a courtesy.
+Nothing is taken from the emulator's vendor/ directory (Apache License 2.0).
+
+Emulator Console is an independent project. It is not affiliated with, endorsed by, or
+sponsored by Amazon Web Services, Inc. "AWS" is a trademark of Amazon.com, Inc.
+or its affiliates.
