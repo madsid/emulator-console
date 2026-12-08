@@ -30,11 +30,13 @@ Requires Node.js 22.13 or later and [AWS Emulator](https://docs.aws.amazon.com/e
 # 1. Start an emulator (or several: aws-emulator -p 0)
 aws-emulator
 
-# 2. Start Emulator Console; it opens http://127.0.0.1:4590
-npx emulator-console
+# 2. Install Emulator Console (not on npm yet) and start it; it opens http://127.0.0.1:4590
+git clone https://github.com/madsid/emulator-console && cd emulator-console
+npm install && npm run build && npm link   # npm link puts emulator-console on your PATH
+emulator-console
 
 # 3. In the shell that runs your code, route AWS traffic through the recording proxy
-eval "$(npx emulator-console env)"
+eval "$(emulator-console env)"
 export AWS_SDK_UA_APP_ID=agent-a   # optional: label these calls
 aws s3 mb s3://demo && aws dynamodb list-tables
 ```
@@ -93,7 +95,7 @@ Add Emulator Console to your agent's MCP configuration:
 ```json
 {
   "mcpServers": {
-    "emulator-console": { "command": "npx", "args": ["-y", "emulator-console", "mcp"] }
+    "emulator-console": { "command": "emulator-console", "args": ["mcp"] }
   }
 }
 ```
